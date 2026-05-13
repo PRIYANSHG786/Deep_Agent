@@ -1,0 +1,12 @@
+pypdf
+langchain_community
+tavily-python
+bcrypt
+langchain_groq
+streamlit
+langchain_mcp_adapters
+fastmcp
+serpapi
+sqlalchemy
+pgvector
+sentence_transformers
